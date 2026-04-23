@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Assignment2_23L-0502</string>
+    <string name="button_submit">Submit</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login">Log In</string>
+    <string name="signup">Sign Up</string>
+    <string name="get_started_now">Get Started now</string>
+
+    <string name="login_description">Create an account or log in to explore about our app</string>
+    <string name="deals">Deals of the Day</string>
+    <string name="recommended">Recommended for You</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="favourites">Favourites</string>
+    <string name="cart">Cart</string>
+    <string name="profile">Profile</string>
+    <string name="add_to_favourites">Added to favourites</string>
+    <string name="product_name">Product</string>
+    <string name="product_price">$1000</string>
+    <string name="product_model">MH-3100000X</string>
+    <string name="account_title">My Details</string>
+    <string name="full_name">Full Name</string>
+
+    <string name="address">Address</string>
+    <string name="dob">Date of Birth</string>
+    <string name="gender">Gender</string>
+    <string name="phone">Phone Number</string>
+    <string name="search_title">Search</string>
+    <string name="search_hint">Search</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="clear_all">Clear all</string>
+    <string name="favourities">Favourities</string>
+    <string name="sample_name">Cody Fisher</string>
+    <string name="sample_email">codyfisher46@example.com</string>
+    <string name="sample_address">New York, USA</string>
+    <string name="sample_dob">11/07/1990</string>
+    <string name="sample_gender">Male</string>
+    <string name="sample_phone">+1 234 453 231 606</string>
+    <string name="shipping">Shipping</string>
+    <string name="shipping_price">Rs 0.00</string>
+    <string name="total">Total</string>
+    <string name="total_price_default">Rs 0</string>
+    <string name="checkout">Checkout</string>
+    <string name="default_qty">1</string>
+    <string name="category_sample">Microphones</string>
+    <string name="new_price">$108.20</string>
+    <string name="old_price">$109.99</string>
+    <string name="product_name_sample">RØDE PodMic</string>
+    <string name="product_desc_sample">Dynamic microphone</string>
+    <string name="hello">Hello</string>
+</resources>
